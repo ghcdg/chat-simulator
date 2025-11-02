@@ -4,60 +4,61 @@ import { Ref, ref, computed } from 'vue'
 
 const defaultMessages: any = [
   {
-    text: '2020 has entered the chat',
+    text: 'Big New !!!',
+    // image: require('@/assets/BrickFace.png'),
     memberId: 0
   },
   {
     text: 'Hello everybody 👋',
-    image: require('@/assets/group.png'),
+    // image: require('@/assets/BrickFace.png'),
     memberId: 1
   },
   {
     text: 'Let\'s get t his started',
-    memberId: 1
-  },
-  {
-    text: 'Welcome, 2020!',
     memberId: 2
   },
   {
-    text: 'Check this out i\'v got a new virus for you guys',
-    memberId: 1
-  },
-  {
-    text: 'What? It\'s just a common flu',
-    memberId: 2
-  },
-  {
-    text: 'Just wait a little 😉',
-    memberId: 1
-  },
-  {
-    text: '...',
-    memberId: 1
-  },
-  {
-    text: 'Damn, you are right!',
-    memberId: 2
-  },
-  {
-    text: 'Ha ha!',
-    memberId: 1
-  },
-  {
-    text: 'Allright, we\'ll all stay at home now!',
+    text: 'Welcome!',
     memberId: 3
   },
   {
-    text: 'Come on, just drink some Disinfectants',
+    text: 'Check this out i\'v got a new virus for you guys',
     memberId: 4
   },
   {
-    text: 'Is there still some toilet paper?',
-    memberId: 2
+    text: 'What? It\'s just a common flu',
+    memberId: 5
   },
   {
-    text: '2020 left the chat',
+    text: 'Just wait a little 😉',
+    memberId: 6
+  },
+  {
+    text: '...',
+    memberId: 7
+  },
+  {
+    text: 'Damn, you are right!',
+    memberId: 8
+  },
+  {
+    text: 'Ha ha!',
+    memberId: 9
+  },
+  {
+    text: 'Allright, we\'ll all stay at home now!',
+    memberId: 10
+  },
+  {
+    text: 'Come on, just drink some Disinfectants',
+    memberId: 11
+  },
+  {
+    text: 'Is there still some toilet paper?',
+    memberId: 12
+  },
+  {
+    text: '-----',
     memberId: 0
   }
 ]

@@ -4,37 +4,81 @@ import { Ref, ref } from 'vue'
 const defaultMembers: Member[] = [
   {
     id: 0,
-    name: 'Admin',
+    name: 'System',
     color: 'blueGray',
     image: ''
   },
   {
     id: 1,
-    name: '2020',
+    name: 'Mouse',
     color: 'gray',
-    image: require('@/assets/2020.png')
+    image: require('@/assets/Mouse.png')
   },
   {
     id: 2,
-    name: 'People',
-    color: 'violet'
+    name: 'Ox',
+    color: 'violet',
+    image: require('@/assets/Ox.png')
   },
   {
     id: 3,
-    name: 'Merkel',
+    name: 'Tiger',
     color: 'cyan',
-    image: require('@/assets/mutti.png')
+    image: require('@/assets/Tiger.png')
   },
   {
     id: 4,
-    name: 'Trump',
+    name: 'Rabbit',
     color: 'emerald',
-    image: require('@/assets/trump.png')
+    image: require('@/assets/Rabbit.png')
   },
   {
     id: 5,
-    name: 'Telekom/SAP',
-    color: 'amber'
+    name: 'Loong',
+    color: 'amber',
+    image: require('@/assets/Loong.png')
+  },
+  {
+    id: 6,
+    name: 'Snake',
+    color: 'rose',
+    image: require('@/assets/Snake.gif')
+  },
+  {
+    id: 7,
+    name: 'Horse',
+    color: 'lime',
+    image: require('@/assets/Horse.png')
+  },
+  {
+    id: 8,
+    name: 'Goat',
+    color: 'fuchsia',
+    image: require('@/assets/Goat.png')
+  },
+  {
+    id: 9,
+    name: 'Monkey',
+    color: 'emerald',
+    image: require('@/assets/Monkey.png')
+  },
+  {
+    id: 10,
+    name: 'Rooster(Twins)',
+    color: 'amber',
+    image: require('@/assets/Rooster(Twins).png')
+  },
+  {
+    id: 11,
+    name: 'Goge',
+    color: 'rose',
+    image: require('@/assets/Doge.png')
+  },
+  {
+    id: 12,
+    name: 'Pigy(Twins)',
+    color: 'lime',
+    image: require('@/assets/Pigy(Twins).png')
   }
 ]
 const membersRef: Ref<Member[]> = ref(defaultMembers)
